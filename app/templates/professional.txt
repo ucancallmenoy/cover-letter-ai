@@ -1,0 +1,13 @@
+Dear Hiring Manager,
+
+I am writing to express my strong interest in the {{ position }} position at {{ company }}. With {{ years_experience }} years of professional experience and a proven track record, I am confident in my ability to contribute meaningfully to your team.
+
+Throughout my career, I have developed deep expertise in {{ skills }}. One of my most notable accomplishments was when I {{ achievement }}. This experience has sharpened my problem-solving skills and reinforced my commitment to delivering high-quality results.
+
+I am particularly drawn to {{ company }} because of its reputation for innovation and excellence. I am eager to bring my skills and experience to your organisation and contribute to continued success.
+
+Thank you for considering my application. I look forward to the opportunity to discuss how my background aligns with your needs.
+
+Sincerely,
+{{ full_name }}
+{{ email }}

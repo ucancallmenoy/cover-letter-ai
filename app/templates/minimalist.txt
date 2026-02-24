@@ -1,0 +1,12 @@
+Hi,
+
+I am {{ full_name }}, applying for {{ position }} at {{ company }}.
+
+Experience: {{ years_experience }} years.
+Key skills: {{ skills }}.
+Notable achievement: {{ achievement }}.
+
+I would appreciate the opportunity to discuss this role further.
+
+{{ full_name }}
+{{ email }}

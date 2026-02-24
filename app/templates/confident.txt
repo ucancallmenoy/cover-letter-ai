@@ -1,0 +1,13 @@
+Dear Hiring Team,
+
+Let me get straight to the point: I am the right candidate for the {{ position }} role at {{ company }}, and here is why.
+
+With {{ years_experience }} years of hands-on experience and mastery in {{ skills }}, I have consistently delivered exceptional results. My proudest achievement? {{ achievement }}. That is the kind of impact I bring to every role I take on.
+
+I do not just meet expectations -- I exceed them. {{ company }} deserves someone who can hit the ground running, and that is exactly what I offer.
+
+I welcome the chance to prove my value in person. Let's talk.
+
+Best regards,
+{{ full_name }}
+{{ email }}
